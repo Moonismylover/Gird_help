@@ -129,7 +129,7 @@ namespace Gird_help
 
         protected override void Draw(GameTime gameTime)
         {
-            GraphicsDevice.Clear(Color.CornflowerBlue);
+            GraphicsDevice.Clear(Color.Black);
 
             _spriteBatch.Begin();
 
@@ -158,7 +158,7 @@ namespace Gird_help
                     }
 
                     // Draw grid border
-                    DrawBorder(rect, Color.Black);
+                    DrawBorder(rect, Color.Green);
                 }
             }
 
